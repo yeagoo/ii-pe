@@ -11,7 +11,6 @@
 	import clsx from "clsx";
 	import {
 		InfoIcon,
-		Link,
 		MoonIcon,
 		RefreshCw,
 		SettingsIcon,
@@ -62,12 +61,6 @@
 			url: "/about/",
 			activeMatch: (pathname) => pathname.startsWith("/about"),
 			icon: InfoIcon,
-		},
-		{
-			name: m["navbar.friends"](),
-			url: "/friends/",
-			activeMatch: (pathname) => pathname.startsWith("/friends"),
-			icon: Link,
 		},
 		{
 			name: m["navbar.screenhello"](),
