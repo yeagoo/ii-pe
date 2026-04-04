@@ -6,7 +6,8 @@
 		"settings": "Ρυθμίσεις",
 		"about": "Σχετικά",
 		"screenhello": "ScreenHello",
-		"toggle_theme": "Αλλαγή θέματος"
+		"toggle_theme": "Αλλαγή θέματος",
+		"friends": "Σύνδεσμοι"
 	},
 	"footer": {
 		"copyright": "© {year} ii.Pe.",
@@ -45,7 +46,12 @@
 			"direction_output": "έξοδος (σε)",
 			"video_server_processing": "Τα βίντεο μεταφορτώνονται σε διακομιστή για επεξεργασία από προεπιλογή, μάθετε πώς να το ρυθμίσετε τοπικά εδώ."
 		},
-		"friend_links": "Σύνδεσμοι Φίλων"
+		"friend_links": "Σύνδεσμοι Φίλων",
+		"linux_docs_alliance": "Συμμαχία τεκμηρίωσης Linux",
+		"check_eol": "Ελέγξτε τον κύκλο ζωής υποστήριξης λογισμικού στο:",
+		"ai_native_panel": "Πιο AI Native πίνακας ελέγχου διακομιστή ανοιχτού κώδικα",
+		"lightweight_web_server": "Ελαφρύς Web Server υψηλά συμβατός με Apache HTTPD",
+		"view_all_friends": "Δείτε όλους τους συνδέσμους →"
 	},
 	"convert": {
 		"external_warning": {
@@ -280,5 +286,8 @@
 			"no_audio": "Δεν βρέθηκε ροή ήχου.",
 			"invalid_rate": "Καθορίστηκε μη έγκυρος ρυθμός δειγματοληψίας: {rate}Hz"
 		}
+	},
+	"friends": {
+		"title": "Φιλικοί σύνδεσμοι"
 	}
 }

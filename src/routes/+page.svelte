@@ -282,6 +282,43 @@
 		</div>
 	</div>
 
+	<div class="mt-10 md:mt-16">
+		<h2 class="text-center text-4xl mb-8">
+			{m["upload.linux_docs_alliance"]()}
+		</h2>
+		<div class="flex gap-4 md:flex-row flex-col">
+			<div class="file-category-card w-full flex flex-col gap-3">
+				<div class="flex flex-wrap justify-center gap-4 friend-links">
+					<a href="https://debian.club/" target="_blank" rel="noopener noreferrer">Debian.Club</a>
+					<a href="https://ubuntu.fan/" target="_blank" rel="noopener noreferrer">Ubuntu.Fan</a>
+					<a href="https://runentlinux.com/" target="_blank" rel="noopener noreferrer">RunEntLinux</a>
+					<a href="https://www.almalinux.com.cn/" target="_blank" rel="noopener noreferrer">AlmaLinuxCN</a>
+				</div>
+			</div>
+		</div>
+
+		<div class="flex gap-4 md:flex-row flex-col mt-4">
+			<div class="file-category-card w-full flex flex-col gap-2">
+				<p class="text-sm text-muted text-center">{m["upload.check_eol"]()}</p>
+				<div class="flex justify-center friend-links">
+					<a href="https://eol.wiki/" target="_blank" rel="noopener noreferrer" class="text-lg font-medium">EOL.Wiki</a>
+				</div>
+			</div>
+			<div class="file-category-card w-full flex flex-col gap-2">
+				<p class="text-sm text-muted text-center">{m["upload.ai_native_panel"]()}</p>
+				<div class="flex justify-center friend-links">
+					<a href="https://web.casa/" target="_blank" rel="noopener noreferrer" class="text-lg font-medium">WebCasa</a>
+				</div>
+			</div>
+			<div class="file-category-card w-full flex flex-col gap-2">
+				<p class="text-sm text-muted text-center">{m["upload.lightweight_web_server"]()}</p>
+				<div class="flex justify-center friend-links">
+					<a href="https://litehttpd.com/" target="_blank" rel="noopener noreferrer" class="text-lg font-medium">LiteHTTPD</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
 	<div class="mt-10 md:mt-16 pb-12">
 		<h2 class="text-center text-4xl mb-8 flex items-center justify-center gap-3">
 			<Link size="32" />
@@ -289,45 +326,7 @@
 		</h2>
 		<div class="file-category-card w-full">
 			<div class="flex flex-wrap justify-center gap-4 text-center friend-links">
-				<a href="https://debian.club/" target="_blank" rel="noopener noreferrer">Debian.Club</a>
-				<a href="https://hestiacp.cn/" target="_blank" rel="noopener noreferrer">Hestiacp.cn</a>
-				<a href="https://portcyou.com/" target="_blank" rel="noopener noreferrer">PortCyou</a>
-				<a href="https://cloud.fan/" target="_blank" rel="noopener noreferrer">CloudFan</a>
-				<a href="https://www.almalinux.com.cn/" target="_blank" rel="noopener noreferrer">AlmaLinuxCN</a>
-				<a href="https://p.cafe/" target="_blank" rel="noopener noreferrer">P.Cafe</a>
-				<a href="https://www.rank.fan/" target="_blank" rel="noopener noreferrer">RankFan</a>
-				<a href="https://www.apponarm.com/" target="_blank" rel="noopener noreferrer">APP on ARM</a>
-				<a href="https://mf8.biz/" target="_blank" rel="noopener noreferrer">MF8</a>
-				<a href="https://aat.ee/" target="_blank" rel="noopener noreferrer">AAT.ee</a>
-				<a href="https://ii.pe/" target="_blank" rel="noopener noreferrer">II.Pe</a>
-				<a href="https://geo.fan/" target="_blank" rel="noopener noreferrer">GEO.Fan</a>
-				<a href="https://llstack.com/" target="_blank" rel="noopener noreferrer">LLStack</a>
-			</div>
-			<div class="flex flex-wrap justify-center gap-4 mt-6 items-center">
-				<a href="https://www.aat.ee/" target="_blank" rel="noopener noreferrer">
-					<img
-						src="https://www.aat.ee/images/badges/featured-badge-light.svg"
-						alt="AAT Featured"
-						class="h-8 dark:hidden"
-					/>
-					<img
-						src="https://www.aat.ee/images/badges/featured-badge-dark.svg"
-						alt="AAT Featured"
-						class="h-8 hidden dark:block"
-					/>
-				</a>
-				<a href="https://www.hicyou.com/" target="_blank" rel="noopener noreferrer">
-					<img
-						src="https://hicyou.com/badge/featured-light.svg"
-						alt="HicYou Featured"
-						class="h-8 dark:hidden"
-					/>
-					<img
-						src="https://hicyou.com/badge/featured-dark.svg"
-						alt="HicYou Featured"
-						class="h-8 hidden dark:block"
-					/>
-				</a>
+				<a href="/friends/">{m["upload.view_all_friends"]()}</a>
 			</div>
 		</div>
 	</div>

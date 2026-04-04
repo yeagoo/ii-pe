@@ -6,7 +6,8 @@
 		"settings": "Ayarlar",
 		"about": "Hakkımızda",
 		"screenhello": "ScreenHello",
-		"toggle_theme": "Temayı değiştir"
+		"toggle_theme": "Temayı değiştir",
+		"friends": "Bağlantılar"
 	},
 	"footer": {
 		"copyright": "© {year} ii.Pe.",
@@ -45,7 +46,12 @@
 			"direction_output": "çıkış (nereye)",
 			"video_server_processing": "Videolar varsayılan olarak işlenmek üzere bir sunucuya yüklenir, buradan yerel olarak nasıl ayarlayacağınızı öğrenin."
 		},
-		"friend_links": "Arkadaş Linkler"
+		"friend_links": "Arkadaş Linkler",
+		"linux_docs_alliance": "Linux Belgelendirme İttifakı",
+		"check_eol": "Yazılım destek yaşam döngüsünü kontrol edin:",
+		"ai_native_panel": "Daha AI Native açık kaynak sunucu kontrol paneli",
+		"lightweight_web_server": "Apache HTTPD ile yüksek uyumlu hafif Web Sunucusu",
+		"view_all_friends": "Tüm bağlantıları görüntüle →"
 	},
 	"convert": {
 		"external_warning": {
@@ -274,5 +280,8 @@
 			"no_audio": "Ses akışı bulunamadı.",
 			"invalid_rate": "Geçersiz örnekleme hızı: {rate}Hz"
 		}
+	},
+	"friends": {
+		"title": "Arkadaş Bağlantıları"
 	}
 }

@@ -6,7 +6,8 @@
 		"settings": "设置",
 		"about": "关于",
 		"screenhello": "ScreenHello",
-		"toggle_theme": "切换主题"
+		"toggle_theme": "切换主题",
+		"friends": "友链"
 	},
 	"footer": {
 		"copyright": "© {year} ii.Pe.",
@@ -46,7 +47,12 @@
 			"direction_output": "输出（目标）",
 			"video_server_processing": "视频默认上传到服务器进行处理，点击这里了解如何在本地设置。"
 		},
-		"friend_links": "友情链接"
+		"friend_links": "友情链接",
+		"linux_docs_alliance": "Linux 文档联盟",
+		"check_eol": "查看软件支持生命周期请看：",
+		"ai_native_panel": "更 AI Native 的开源服务器控制面板",
+		"lightweight_web_server": "高度兼容 Apache HTTPD 的轻量化 Web Server",
+		"view_all_friends": "查看所有友情链接 →"
 	},
 	"convert": {
 		"archive_file": {
@@ -345,5 +351,8 @@
 			"description": "如有问题，请发送电子邮件至：[email_link]hello@ii.pe[/email_link]。如果你使用的是第三方 ii.Pe 实例，请联系该实例的托管者。"
 		},
 		"last_updated": "最后更新：2025-10-19"
+	},
+	"friends": {
+		"title": "友情链接"
 	}
 }

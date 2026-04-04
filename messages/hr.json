@@ -6,7 +6,8 @@
 		"settings": "Postavke",
 		"about": "O nama",
 		"screenhello": "ScreenHello",
-		"toggle_theme": "Promijeni temu"
+		"toggle_theme": "Promijeni temu",
+		"friends": "Linkovi"
 	},
 	"footer": {
 		"copyright": "© {year} ii.Pe.",
@@ -45,7 +46,12 @@
 			"direction_output": "izlaz (u)",
 			"video_server_processing": "Videozapisi se prema zadanim postavkama prenose na poslužitelj radi obrade, saznajte kako to lokalno postaviti ovdje."
 		},
-		"friend_links": "Prijateljski Linkovi"
+		"friend_links": "Prijateljski Linkovi",
+		"linux_docs_alliance": "Linux dokumentacijski savez",
+		"check_eol": "Provjerite životni ciklus podrške softvera na:",
+		"ai_native_panel": "AI Native panel za kontrolu poslužitelja otvorenog koda",
+		"lightweight_web_server": "Lagani web poslužitelj visoko kompatibilan s Apache HTTPD",
+		"view_all_friends": "Pogledaj sve linkove →"
 	},
 	"convert": {
 		"panel": {
@@ -253,5 +259,8 @@
 			"no_audio": "Nije pronađen audio.",
 			"invalid_rate": "Upisan nevažeći sample rate: {rate}Hz!"
 		}
+	},
+	"friends": {
+		"title": "Prijateljski linkovi"
 	}
 }

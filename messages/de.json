@@ -6,7 +6,8 @@
 		"settings": "Optionen",
 		"about": "Über",
 		"screenhello": "ScreenHello",
-		"toggle_theme": "Design wechseln"
+		"toggle_theme": "Design wechseln",
+		"friends": "Links"
 	},
 	"footer": {
 		"copyright": "© {year} ii.Pe.",
@@ -46,7 +47,12 @@
 			"direction_output": "Ausgabe (nach)",
 			"video_server_processing": "Videos werden standardmäßig zur Verarbeitung auf einen Server hochgeladen. Erfahre hier, wie du die Verarbeitung lokal einrichten kannst."
 		},
-		"friend_links": "Partnerlinks"
+		"friend_links": "Partnerlinks",
+		"linux_docs_alliance": "Linux-Dokumentationsallianz",
+		"check_eol": "Prüfen Sie den Software-Support-Lebenszyklus unter:",
+		"ai_native_panel": "AI-nativeres Open-Source-Server-Kontrollpanel",
+		"lightweight_web_server": "Leichtgewichtiger Webserver mit hoher Apache HTTPD-Kompatibilität",
+		"view_all_friends": "Alle Links anzeigen →"
 	},
 	"convert": {
 		"archive_file": {
@@ -358,5 +364,8 @@
 			"description": "Für Fragen sende uns eine E-Mail an: [email_link]hello@ii.pe[/email_link]. Wenn du eine Drittanbieter-Instanz von ii.Pe verwendest, kontaktiere bitte stattdessen den Hoster dieser Instanz."
 		},
 		"last_updated": "Zuletzt aktualisiert: 29.10.2025"
+	},
+	"friends": {
+		"title": "Freundschaftslinks"
 	}
 }

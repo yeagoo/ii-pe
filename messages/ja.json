@@ -6,7 +6,8 @@
 		"settings": "設定",
 		"about": "概要",
 		"screenhello": "ScreenHello",
-		"toggle_theme": "テーマ切り替え"
+		"toggle_theme": "テーマ切り替え",
+		"friends": "リンク"
 	},
 	"footer": {
 		"copyright": "© {year} ii.Pe.",
@@ -44,7 +45,12 @@
 			"direction_output": "出力（先）",
 			"video_server_processing": "動画はデフォルトでサーバーにアップロードされて処理されます。ローカルで設定する方法はこちらをご覧ください。"
 		},
-		"friend_links": "リンク"
+		"friend_links": "リンク",
+		"linux_docs_alliance": "Linux ドキュメントアライアンス",
+		"check_eol": "ソフトウェアサポートライフサイクルはこちら：",
+		"ai_native_panel": "よりAI Nativeなオープンソースサーバーコントロールパネル",
+		"lightweight_web_server": "Apache HTTPD と高い互換性を持つ軽量 Web サーバー",
+		"view_all_friends": "すべてのリンクを見る →"
 	},
 	"convert": {
 		"external_warning": {
@@ -273,5 +279,8 @@
 			"no_audio": "音声ストリームが見つかりません。",
 			"invalid_rate": "無効なサンプリングレートが指定されました: {rate}Hz"
 		}
+	},
+	"friends": {
+		"title": "フレンドリンク"
 	}
 }

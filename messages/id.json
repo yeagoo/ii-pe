@@ -6,7 +6,8 @@
 		"settings": "Pengaturan",
 		"about": "Tentang",
 		"screenhello": "ScreenHello",
-		"toggle_theme": "Ubah tema"
+		"toggle_theme": "Ubah tema",
+		"friends": "Tautan"
 	},
 	"footer": {
 		"copyright": "© {year} ii.Pe.",
@@ -46,7 +47,12 @@
 			"direction_output": "keluaran (ke)",
 			"video_server_processing": "Video diunggah ke server untuk diproses secara default, pelajari cara mengaturnya secara lokal di sini."
 		},
-		"friend_links": "Tautan Teman"
+		"friend_links": "Tautan Teman",
+		"linux_docs_alliance": "Aliansi Dokumentasi Linux",
+		"check_eol": "Periksa siklus hidup dukungan perangkat lunak di:",
+		"ai_native_panel": "Panel kontrol server open source yang lebih AI Native",
+		"lightweight_web_server": "Web Server ringan yang sangat kompatibel dengan Apache HTTPD",
+		"view_all_friends": "Lihat semua tautan →"
 	},
 	"convert": {
 		"external_warning": {
@@ -288,5 +294,8 @@
 		"button": "JPEGIFY {compression}%!!!",
 		"download": "Unduh",
 		"delete": "Hapus"
+	},
+	"friends": {
+		"title": "Tautan Teman"
 	}
 }

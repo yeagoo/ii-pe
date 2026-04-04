@@ -6,7 +6,8 @@
 		"settings": "Paramètres",
 		"about": "À propos",
 		"screenhello": "ScreenHello",
-		"toggle_theme": "Changer de thème"
+		"toggle_theme": "Changer de thème",
+		"friends": "Liens"
 	},
 	"footer": {
 		"copyright": "© {year} ii.Pe.",
@@ -44,7 +45,12 @@
 			"direction_output": "sortie (vers)",
 			"video_server_processing": "Les vidéos sont téléchargées sur un serveur pour être traitées par défaut, apprenez comment configurer cela localement ici."
 		},
-		"friend_links": "Liens Amis"
+		"friend_links": "Liens Amis",
+		"linux_docs_alliance": "Alliance de documentation Linux",
+		"check_eol": "Vérifiez le cycle de vie du support logiciel sur :",
+		"ai_native_panel": "Panneau de contrôle serveur open source plus AI Native",
+		"lightweight_web_server": "Serveur web léger hautement compatible avec Apache HTTPD",
+		"view_all_friends": "Voir tous les liens →"
 	},
 	"convert": {
 		"panel": {
@@ -256,5 +262,8 @@
 			"no_audio": "Aucun flux audio détécté.",
 			"invalid_rate": "Taux d'échantillonnage spécifié non valide: {rate}Hz"
 		}
+	},
+	"friends": {
+		"title": "Liens amis"
 	}
 }

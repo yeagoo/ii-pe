@@ -6,7 +6,8 @@
 		"settings": "Settings",
 		"about": "About",
 		"screenhello": "ScreenHello",
-		"toggle_theme": "Toggle theme"
+		"toggle_theme": "Toggle theme",
+		"friends": "Friends"
 	},
 	"footer": {
 		"copyright": "© {year} ii.Pe.",
@@ -51,7 +52,12 @@
 			"image": "image",
 			"extract_error": "Error extracting {filename}: {error}"
 		},
-		"friend_links": "Friend Links"
+		"friend_links": "Friend Links",
+		"linux_docs_alliance": "Linux Documentation Alliance",
+		"check_eol": "Check software support lifecycle at:",
+		"ai_native_panel": "More AI Native open source server control panel",
+		"lightweight_web_server": "Lightweight Web Server highly compatible with Apache HTTPD",
+		"view_all_friends": "View all friend links →"
 	},
 	"convert": {
 		"large_file_warning": "Due to browser / device limitations, video to audio conversion is disabled for this file as it is larger than {limit}GB. We recommend using Firefox or Safari for files of this size since they have less limitations.",
@@ -359,5 +365,8 @@
 	},
 	"toast": {
 		"insecure_context": "You are visiting ii.Pe in an insecure context (e.g. accessing over HTTP instead of HTTPS). Some features may not work as expected."
+	},
+	"friends": {
+		"title": "Friend Links"
 	}
 }

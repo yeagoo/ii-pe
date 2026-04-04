@@ -6,7 +6,8 @@
 		"settings": "설정",
 		"about": "정보",
 		"screenhello": "ScreenHello",
-		"toggle_theme": "테마 전환"
+		"toggle_theme": "테마 전환",
+		"friends": "링크"
 	},
 	"footer": {
 		"copyright": "© {year} ii.Pe.",
@@ -46,7 +47,12 @@
 			"direction_output": "출력 (to)",
 			"video_server_processing": "동영상은 기본적으로 처리를 위해 서버로 업로드됩니다. 로컬로 처리하도록 설정하는 방법은 여기에서 확인하세요."
 		},
-		"friend_links": "친구 링크"
+		"friend_links": "친구 링크",
+		"linux_docs_alliance": "Linux 문서 연합",
+		"check_eol": "소프트웨어 지원 수명 주기 확인:",
+		"ai_native_panel": "더 AI Native한 오픈소스 서버 제어판",
+		"lightweight_web_server": "Apache HTTPD와 호환되는 경량 웹 서버",
+		"view_all_friends": "모든 링크 보기 →"
 	},
 	"convert": {
 		"archive_file": {
@@ -331,5 +337,8 @@
 			"description": "질문이 있으시면 다음 이메일로 문의해 주세요: [email_link]hello@ii.pe[/email_link]. 서드파티 ii.Pe 인스턴스를 사용 중인 경우 해당 인스턴스의 호스트에게 문의해 주세요."
 		},
 		"last_updated": "Last updated: 2025-10-19"
+	},
+	"friends": {
+		"title": "친구 링크"
 	}
 }
