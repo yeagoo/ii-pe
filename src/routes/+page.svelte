@@ -326,6 +326,8 @@
 		</h2>
 		<div class="file-category-card w-full">
 			<div class="flex flex-wrap justify-center gap-4 text-center friend-links">
+				<a href="https://hiemdash.com" target="_blank" rel="noopener noreferrer">HiEmdash</a>
+				<a href="https://qoo.im" target="_blank" rel="noopener noreferrer">QOO.IM</a>
 				<a href="/friends/">{m["upload.view_all_friends"]()}</a>
 			</div>
 		</div>

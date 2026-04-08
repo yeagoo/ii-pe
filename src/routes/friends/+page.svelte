@@ -38,6 +38,8 @@
 				<a href="https://www.screenhello.com/" target="_blank" rel="noopener noreferrer">ScreenHello</a>
 				<a href="https://eol.wiki/" target="_blank" rel="noopener noreferrer">EOL.Wiki</a>
 				<a href="https://geo.fan/" target="_blank" rel="noopener noreferrer">GEO.Fan</a>
+				<a href="https://hiemdash.com" target="_blank" rel="noopener noreferrer">HiEmdash</a>
+				<a href="https://qoo.im" target="_blank" rel="noopener noreferrer">QOO.IM</a>
 				<a href="https://web.casa/" target="_blank" rel="noopener noreferrer">WebCasa</a>
 				<a href="https://litehttpd.com/" target="_blank" rel="noopener noreferrer">LiteHTTPD</a>
 				<a href="https://llstack.com/" target="_blank" rel="noopener noreferrer">LLStack</a>
